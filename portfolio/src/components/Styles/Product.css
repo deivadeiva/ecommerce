@@ -1,0 +1,136 @@
+.content {
+    text-align: center;
+
+}
+
+.card-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+    padding-bottom: 40px;
+    opacity: 0;
+    animation: zoomIn ease 1s forwards;
+    animation-delay: .2s;
+}
+
+
+.card {
+    width: 300px;
+    height: 570px;
+    background-color: rgba(0,123,255,0.2);
+    border-radius: 50px 0px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    justify-items: center;
+    margin-top: 20px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+
+.card-content {
+    text-align: left;
+    padding: 20px;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+.btn {
+    background-color: #ec660d;
+    color: white;
+    border: 10px;
+    padding: 15px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+
+}
+
+.btn:hover {
+    background-color: #030202;
+    transform: scale(1.15);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+   
+    height: 250px;
+    border-radius: 20px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    animation: slideTop ease 1s forwards;
+    animation-delay: .2s;
+}
+
+.f {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #000000;
+    font-size: 23px;
+    font-weight: bold;
+    margin-top: 20px;
+    animation: slideTop ease 1s forwards;
+    animation-delay: .4s;
+
+
+}
+
+.f:hover {
+    color: chocolate;
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    text-decoration: none;
+    border-bottom: 2px solid chocolate;
+
+
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+    animation: slideTop ease 1s forwards;
+    animation-delay: .6s;
+}
+
+.social-icons a {
+    color: #000000;
+    font-size: 30px;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: chocolate;
+    transform: scale(1.52);
+    transition: transform 0.3s ease;
+}
+
+.footer p {
+    margin-top: 40px;
+    color: #000000;
+    font-size: 16px;
+    animation: slideTop ease 1s forwards;
+    animation-delay: .8s;
+}
